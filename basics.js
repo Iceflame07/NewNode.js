@@ -18,11 +18,15 @@ function checkLogin(req, res, next) {
   next();
 }
  
-app.get('/', checkLogin, (req, res) =>
-  res.send('WalkingCompiler!, Subscribe to my YouTube channel!'));
+app.get('/users/:id', (req, res) => {
+  const {id} = req.params;
+  res.send(`User ID: ${id}`)
+});
 
-app.get('/about', (req, res) => 
-  res.send('WalkingCompiler!, I am a software developer and content creator.'));
+app.get('/users', (req, res) => {
+  const {name} = req.body;
+  res.send(`User, ${name} created`);
+});
 
 app.get('/contact', (req, res) => {
   res.send('WalkingCompiler!, This is my contact page.');
