@@ -6,9 +6,10 @@ app.use(express.json());
 app.set('view engine', 'ejs');
 
 app.get('/', (req, res) => {
+    let arr = ['1,2,3,4']
     res.render('index', { 
-        userName: 'WalkingCompiler123',
-        array: ['']
+        userName: 'WalkingCompiler', 
+        num: arr
     });
 });
 

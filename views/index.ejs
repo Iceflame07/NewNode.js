@@ -6,7 +6,10 @@
     <title>WalkingCompiler</title>
 </head>
 <body>
-    <h1><%= userName %> <% array.forEach(element => { %><%= element %><% }) %></h1>
-    <h2>Welcome to the official homepage of <%= userName %>!</h2>
+    <h1><%= userName %></h1>
+    <% for( let index = 0; index < num.length; index++ ) { %>
+        <h1>Count <%= num[index] %></h1>
+    <% } %>
+    <%- include('footer') %>
 </body>
 </html>
